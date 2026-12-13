@@ -1,0 +1,5 @@
+name: TokensSMP
+version: 1.0.0
+main: com.tokens.TokensSMP
+api-version: '1.21'
+description: Custom Economy Plugin
